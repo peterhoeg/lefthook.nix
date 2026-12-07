@@ -29,7 +29,7 @@ in
   options = {
     package = mkOption {
       type = types.package;
-      description = lib.mdDoc ''
+      description = ''
         `lefthook` package to use.
       '';
       default = pkgs.lefthook;
@@ -37,14 +37,14 @@ in
 
     config = mkOption {
       type = types.attrs;
-      description = lib.mdDoc ''
+      description = ''
         lefthook configuration to use.
       '';
     };
 
     rootSrc = mkOption {
       type = types.path;
-      description = lib.mdDoc ''
+      description = ''
         The root path for lefthook.
       '';
     };
