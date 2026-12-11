@@ -71,7 +71,7 @@ in
       ln -fs ${configFile} ./src/lefthook.yml
 
       cd ./src
-      git init
+      git init -q
       git add .
       ${cfg.package}/bin/lefthook run pre-commit
 
